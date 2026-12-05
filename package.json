@@ -16,8 +16,8 @@
 		"@fortawesome/fontawesome-free": "^7.3.1"
 	},
 	"devDependencies": {
-		"html-validate": "^11.21.1",
-		"prettier": "^3.10.1",
+		"html-validate": "^11.23.0",
+		"prettier": "^3.10.2",
 		"prettier-plugin-go-template": "^0.0.15"
 	}
 }
